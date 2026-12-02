@@ -84,7 +84,7 @@ rws$processing$sap1$series_4
 #> [1] ""
 #> 
 #> $id
-#> [1] "3714c252-72d5-4192-a9e0-149f121967d7"
+#> [1] "e2519e86-431a-4973-9812-4ddf3be668c7"
 #> 
 #> attr(,"class")
 #> [1] "JD3_TSMONIKER"
@@ -202,7 +202,11 @@ rws$processing$sap1$series_4
 #> User-defined variables: No
 #> 
 #> Outliers
-#> Is enabled: No
+#> Detection span: ALL
+#> Outliers type: ao, ls, tc
+#> Critical value: 0 (Auto)
+#> TC rate: 0,7 (Auto)
+#> EML estimation: No
 #> 
 #> ARIMA
 #> SARIMA model: (0,1,1) (0,1,1)
@@ -218,6 +222,9 @@ rws$processing$sap1$series_4
 #> Seasonal tolerance: 2
 #> Seasonal boundary: 0.8
 #> Method: ALG_BURMAN
+#> Forecasts: -2
+#> Backcasts: 0
+#> Bias: TRUE
 #> 
 #> Benchmarking
 #> Is enabled: No
@@ -254,7 +261,11 @@ rws$processing$sap1$series_4
 #> User-defined variables: No
 #> 
 #> Outliers
-#> Is enabled: No
+#> Detection span: ALL
+#> Outliers type: ao, ls, tc
+#> Critical value: 0 (Auto)
+#> TC rate: 0,7 (Auto)
+#> EML estimation: No
 #> 
 #> ARIMA
 #> SARIMA model: (0,1,1) (0,1,1)
@@ -270,6 +281,9 @@ rws$processing$sap1$series_4
 #> Seasonal tolerance: 2
 #> Seasonal boundary: 0.8
 #> Method: ALG_BURMAN
+#> Forecasts: -2
+#> Backcasts: 0
+#> Bias: TRUE
 #> 
 #> Benchmarking
 #> Is enabled: No
@@ -308,7 +322,10 @@ rws$processing$sap1$series_4
 #> User-defined variables: No
 #> 
 #> Outliers
-#> Is enabled: No
+#> Detection span: ALL
+#> Critical value: 0 (Auto)
+#> TC rate: 0,7 (Auto)
+#> EML estimation: No
 #> 
 #> ARIMA
 #> SARIMA model: (0,1,1) (0,1,1)
@@ -324,6 +341,9 @@ rws$processing$sap1$series_4
 #> Seasonal tolerance: 2
 #> Seasonal boundary: 0.8
 #> Method: ALG_BURMAN
+#> Forecasts: -2
+#> Backcasts: 0
+#> Bias: TRUE
 #> 
 #> Benchmarking
 #> Is enabled: No
@@ -349,6 +369,6 @@ rws$processing$sap1$series_4
 
 # Writing the workspace
 save_workspace(jws, file.path(dir, "workspace.xml"))
-#> The workspace will be written to /tmp/RtmpafwILF/workspace.xml.
+#> The workspace will be written to /tmp/RtmpIe5AWZ/workspace.xml.
 # }
 ```
