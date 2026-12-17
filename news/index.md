@@ -10,6 +10,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### [Unreleased](https://github.com/rjdverse/rjd3workspace/compare/v3.9.0...HEAD)
 
+#### Changed
+
+- Updated JARS from jdplus-main to
+  [3.10.0](https://github.com/jdemetra/jdplus-main/releases/tag/v3.10.0)
+
 ### [3.9.0](https://github.com/rjdverse/rjd3workspace/compare/v3.8.0...v3.9.0) - 2026-09-29
 
 #### Changed
